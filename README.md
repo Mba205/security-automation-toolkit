@@ -17,6 +17,9 @@ Takes an IP address, queries a public geolocation/intelligence API, and generate
 ### 2. Port Check Tool
 Performs a controlled check of a small set of common ports on a host and saves the results in JSON format.
 
+### 3. Failed Login Analyzer
+Processes sample authentication logs, identifies failed login attempts, counts suspicious activity by IP and user and generates a structured JSON report for investigation workflows.
+
 ## Project Structure
 
 ```bash
@@ -25,6 +28,7 @@ security-automation-toolkit/
 ├── src/
 │   ├── ip_enrichment.py
 │   └── port_check.py
+|   └── failed_login_analyzer.py
 │
 ├── outputs/
 │
@@ -45,6 +49,7 @@ security-automation-toolkit/
 ## Run Port Check
    
    python src/port_check.py
+   python src/failed_login_analyzer.py
 
 ---
 ## Example Outputs
